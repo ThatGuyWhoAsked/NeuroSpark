@@ -1,0 +1,5 @@
+{
+  "name": "NeuroSpark AI Tutor",
+  "description": "An adaptive, personalized AI learning platform featuring structured modules, progress tracking, and skill-based curriculum adjustment using Cerebras LLMs (BYOK).",
+  "requestFramePermissions": []
+}
